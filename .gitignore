@@ -15,11 +15,11 @@ env/
 
 # Streamlit secrets (keep local only!)
 .streamlit/secrets.toml
+!.streamlit/secrets.toml.example
 
-# Local Streamlit configs / cache
+# Local Streamlit cache
 .streamlit/*.json
 .streamlit/*.yaml
-.streamlit/config.toml
 
 # Logs / temp files
 *.log
